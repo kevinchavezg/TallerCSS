@@ -1,0 +1,117 @@
+:root{
+    --colorTitulo: orange;
+    --colorTexto: white;
+    --borde: yellowgreen;
+    --fuente: 'Arial Black';
+    --colorFondo: #f56642;
+}
+
+h1{
+    color: var(--colorTitulo);
+    font-family: var(--fuente);
+    font-size: 100px;
+    text-align: center;
+}
+
+h2{
+    color: var(--colorTitulo);
+    font-family: var(--fuente);
+    font-size: 30px;
+}
+
+h3{
+    color: rgb(228, 248, 52);
+    font-family: 'Arial';
+    font-size: 25px;
+    text-align: center;
+}
+
+h5{
+    color: rgb(0, 0, 0);
+    font-family: 'Arial';
+    text-align: center;
+}
+
+header{
+    background: linear-gradient(red,brown);
+    font-family: 'Arial';
+    color: var(--colorTexto);
+}
+
+body{
+    background-color: var(--colorFondo);
+}
+
+section{
+    border: 2px solid red;
+}
+
+table{
+    border: 2px solid var(--borde);
+    width: 100%;
+    text-align: center;
+    color: var(--colorTexto);
+    font-family: 'Arial';
+    font-size: 28px;
+}
+
+th{
+    background-color: brown;
+    color: var(--colorTexto);
+    font-family: var(--fuente);
+    font-size: 30px;
+}
+
+tr{
+    background-color: rgb(224, 65, 65);
+}
+
+p{
+    color: var(--colorTexto);
+    font-size: 20px;
+    font-family: 'Arial';
+}
+
+form{
+    border: 2px solid var(--borde);
+    background-color: brown;
+    width: 50%;
+    margin: auto;
+    color: var(--colorTexto);
+    font-family: 'Arial';
+}
+
+ul{
+    font-family: var(--fuente);
+    color: green;
+}
+
+ol{
+    font-family: var(--fuente);
+    color: green;
+}
+
+nav{
+    background-color: rgb(228, 0, 0);
+    font-family: var(--fuente);
+    color: var(--colorTexto);
+    font-size: 25px;
+}
+
+input[type="submit"]{
+    background: linear-gradient(to right, darkgrey, skyblue);
+    color: black;
+    font-family: var(--fuente);
+    font-size: 20px;
+}
+
+input[type="reset"]{
+    background: linear-gradient(to right, darkgrey, skyblue);
+    color: black;
+    font-family: var(--fuente);
+    font-size: 20px;
+}
+
+section[id="banner"]{
+    background: radial-gradient(circle, yellow, var(--colorFondo));
+}
